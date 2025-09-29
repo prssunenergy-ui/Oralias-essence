@@ -1,0 +1,125 @@
+
+ <!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Productos Artesanales Oralia's</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 text-gray-800 font-sans">
+
+  <!-- Header -->
+  <header class="bg-white shadow-md sticky top-0 z-50">
+    <div class="container mx-auto flex justify-between items-center p-4">
+      <h1 class="text-2xl font-bold text-green-700">Artesanales</h1>
+
+      <!-- Botón menú (móvil) -->
+      <button id="menu-btn" class="sm:hidden text-green-700 text-2xl">☰</button>
+
+      <!-- Menú escritorio -->
+      <nav id="menu" class="hidden sm:flex space-x-6">
+        <a href="#productos" class="hover:text-green-600">Productos</a>
+        <a href="#sobre" class="hover:text-green-600">Sobre mí</a>
+        <a href="#contacto" class="hover:text-green-600">Contacto</a>
+      </nav>
+    </div>
+
+    <!-- Menú móvil -->
+    <div id="mobile-menu" class="hidden flex-col bg-white sm:hidden border-t">
+      <a href="#productos" class="hover:text-green-600 p-4 block">Productos</a>
+      <a href="#sobre" class="hover:text-green-600 p-4 block">Sobre mí</a>
+      <a href="#contacto" class="hover:text-green-600 p-4 block">Contacto</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="bg-green-100 py-12 sm:py-16 text-center px-4">
+    <h2 class="text-2xl sm:text-4xl font-bold mb-4">Oralia's</h2>
+    <h2 class="text-xl sm:text-4xl font-bold mb-4">Velas, Jabones y Luffas 100% Artesanales</h2>
+    <p class="text-base sm:text-lg mb-6">
+      Productos hechos a mano con ingredientes naturales, pensados para tu bienestar.
+    </p>
+    <a href="#productos" class="bg-green-600 text-white px-6 py-3 rounded-lg shadow hover:bg-green-700">Ver productos</a>
+  </section>
+
+  <!-- Productos -->
+  <section id="productos" class="container mx-auto py-16 px-4">
+    <h3 class="text-3xl font-bold text-center mb-12">Nuestros Productos</h3>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+
+      <!-- Producto 1 -->
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+        <img src="vela1.jpg" alt="Velas artesanales"
+          class="rounded-lg mb-4 w-full h-48 object-cover max-w-full">
+        <h4 class="text-xl font-semibold mb-2">Velas Artesanales</h4>
+        <p class="mb-4 text-gray-600">Velas decorativas hechas con cera natural y aromas relajantes. Perfectas para
+          crear un ambiente único en tu hogar.</p>
+        <p class="font-bold text-green-700 mb-4">$6.00</p>
+        <a href="https://amazon.com/tu-link-vela" target="_blank"
+          class="bg-yellow-500 text-white px-4 py-2 rounded-lg shadow hover:bg-yellow-600"> 🛒 Comprar en Amazon </a>
+      </div>
+
+      <!-- Producto 2 -->
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+        <img src="jabon1.jpg" alt="Jabones artesanales"
+          class="rounded-lg mb-4 w-full h-48 object-cover max-w-full">
+        <h4 class="text-xl font-semibold mb-2">Jabones Naturales</h4>
+        <p class="mb-4 text-gray-600">Jabones hidratantes elaborados con aceites vegetales y extractos naturales. Ideales
+          para cuidar y nutrir tu piel.</p>
+        <p class="font-bold text-green-700 mb-4">$6.00</p>
+        <a href="https://amazon.com/tu-link-jabon" target="_blank"
+          class="bg-yellow-500 text-white px-4 py-2 rounded-lg shadow hover:bg-yellow-600"> 🛒 Comprar en Amazon </a>
+      </div>
+
+      <!-- Producto 3 -->
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+        <img src="luffa1.jpg" alt="Luffas naturales"
+          class="rounded-lg mb-4 w-full h-48 object-cover max-w-full">
+        <h4 class="text-xl font-semibold mb-2">Luffas Naturales</h4>
+        <p class="mb-4 text-gray-600">Exfoliantes 100% naturales que ayudan a renovar tu piel de manera ecológica y
+          saludable.</p>
+        <p class="font-bold text-green-700 mb-4">$12.00</p>
+        <a href="https://amazon.com/tu-link-luffa" target="_blank"
+          class="bg-yellow-500 text-white px-4 py-2 rounded-lg shadow hover:bg-yellow-600"> 🛒 Comprar en Amazon </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Sobre mí -->
+  <section id="sobre" class="bg-green-50 py-16 px-4 text-center">
+    <h3 class="text-3xl font-bold mb-6">Sobre mí</h3>
+    <p class="max-w-2xl mx-auto text-base sm:text-lg text-gray-700">
+      Soy un emprendedor dedicado a crear productos artesanales que combinan tradición, calidad y amor por lo natural.
+      Cada vela, jabón y luffa está hecho a mano con dedicación, pensado en tu bienestar.
+    </p>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="container mx-auto py-16 px-4 text-center">
+    <h3 class="text-3xl font-bold mb-6">Contacto</h3>
+    <p class="mb-4">¿Quieres hacer un pedido o tienes dudas? Escríbeme:</p>
+    <a href="mailto:tuemail@correo.com"
+      class="bg-green-600 text-white px-6 py-3 rounded-lg shadow hover:bg-green-700">Enviar correo</a>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white text-center py-6">
+    <p>&copy; 2025 Artesanales | Hecho a mano con ❤️</p>
+  </footer>
+
+  <!-- Script menú móvil -->
+  <script>
+    const btn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    btn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+  </script>
+</body>
+
+</html>
